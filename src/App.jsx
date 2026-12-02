@@ -4,7 +4,8 @@ import Landing from './pages/landing'
 import Nav from './components/nav'
 import Footer from './components/footer'
 import Services from './pages/whatweofferpage2'
-import ContactPage from './pages/contactPage'
+import ContactPage from "./pages/contactpage";
+
 
 
 const App = () => {
